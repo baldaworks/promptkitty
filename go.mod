@@ -1,6 +1,6 @@
 module github.com/baldaworks/promptkitty
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/hupe1980/vecgo v0.0.15
