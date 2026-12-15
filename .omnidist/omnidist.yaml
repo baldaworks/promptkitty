@@ -25,7 +25,7 @@ profiles:
                 package: '@baldaworks/promptkitty'
                 registry: https://registry.npmjs.org
                 access: public
-                publish-auth: token
+                publish-auth: trusted
                 repository-url: https://github.com/baldaworks/promptkitty
                 license: MIT
                 keywords:
